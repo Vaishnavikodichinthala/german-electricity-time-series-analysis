@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.venv/
+.pytest_cache/
+.mypy_cache/
+.DS_Store
+artefacts/charts/*.png
+artefacts/results/*.csv
+artefacts/logs/*.log
+trained_models/*.keras
